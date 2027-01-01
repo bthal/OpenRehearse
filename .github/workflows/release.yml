@@ -47,7 +47,7 @@ jobs:
             client/package-lock.json
             client/score-web/package-lock.json
 
-      - uses: expo/expo-github-action@eab7a230208c952974db8c3245cfd78402c7b385 # 9.0.0
+      - uses: expo/expo-github-action@fff17c9d151baaa36bea7a3c408ba2345fd38b7e # 9.0.3
         with:
           eas-version: latest
           packager: npm
